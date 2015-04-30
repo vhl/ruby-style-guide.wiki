@@ -1,2 +1,2 @@
 Welcome to the ruby-style-guide wiki!
-[naive link to readme in attached repo](README.md)
+[naive link to readme in attached repo](vhl/ruby-style-guide/README.md)
