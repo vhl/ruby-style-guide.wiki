@@ -1,5 +1,6 @@
 # Massive outline
 ## Refactoring Guidelines doc
+[vhl/docs/code_quality/refactoring_guidelines.docx](vhl/docs/code_quality/refactoring_guidelines.docx) (these links suck)
 ### Controllers
 * Keep methods to < 6 LOC, for reals. (You can't just hide the other lines in a private.)
 * No business logic
