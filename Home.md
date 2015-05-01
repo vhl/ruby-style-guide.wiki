@@ -1,6 +1,32 @@
 # Massive outline
+## How to review a pull request
+[vhl/docs/code_quality/how_to_review_a_pull_request.md](vhl/docs/code_quality/how_to_review_a_pull_request.md)
+Leaving out syntactical nitpicking included in this doc for now.
+
+### Controllers
+### Views
+### Models
+### Testing
+#### Unit tests
+* There should be a `describe` block for each method
+* Use a new `describe` block for any validations or scopes that are tested
+* Complex or multiple `it` statements should go in a `context` block (a single, short `it` can stand alone)
+* Context blocks should almost always begin with one of three words "when", "with" or "given"
+* For both `context` statements and `it` statements, make sure you can easily identify the purpose of the spec, and that it describes the behavior desired, and not simply the code being tested
+* When testing a method with a conditional, the test should exercise the conditional
+#### Integration tests
+* Each `Scenario` has its own setup and teardown, so it's acceptable to test multiple user actions that follow one another within a scenario
+* If a Scenario is too long or complicated, then break it up
+* Use `Given`, `When`, and `Then` meaningfully
+
+### UI
+### Presenters
+### Modules
+
+
 ## Refactoring Guidelines doc
 [vhl/docs/code_quality/refactoring_guidelines.docx](vhl/docs/code_quality/refactoring_guidelines.docx) (these links suck)
+
 ### Controllers
 * Keep methods to < 6 LOC, for reals. (You can't just hide the other lines in a private.)
 * No business logic
