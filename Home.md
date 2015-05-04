@@ -14,13 +14,18 @@ Leaving out syntactical nitpicking included in this doc for now.
 * Context blocks should almost always begin with one of three words "when", "with" or "given"
 * For both `context` statements and `it` statements, make sure you can easily identify the purpose of the spec, and that it describes the behavior desired, and not simply the code being tested
 * When testing a method with a conditional, the test should exercise the conditional
+
 #### Integration tests
 * Each `Scenario` has its own setup and teardown, so it's acceptable to test multiple user actions that follow one another within a scenario
-* If a Scenario is too long or complicated, then break it up
+* If a `Scenario` is too long or complicated, then break it up
 * Use `Given`, `When`, and `Then` meaningfully
+* Do not use any instance variables except @user (for the current logged in user)
+* Use `"([^"]*)"` in the body to allow specifying things like Program titles, Course names, etc.
 
 ### UI
 ### Presenters
+
+
 ### Modules
 
 
@@ -62,8 +67,8 @@ Inclusion order:
   3. has_and_belongs_to_many
   4. belongs_to
 4. named scopes
-5. callbacks
-6. validations
+5. validations
+6. callbacks
 7. class-level macros (delegate, accepts_nested_attributes, etc)
 
 ### General Coding Principles
