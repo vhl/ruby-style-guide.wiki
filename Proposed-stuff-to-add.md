@@ -1,0 +1,1 @@
+Prefer attr_accessors over assigning to/reading from instance variables.
